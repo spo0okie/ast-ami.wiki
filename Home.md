@@ -1,5 +1,5 @@
 ## Цепочка взаимодействия следующая
-![Схема](https://drive.google.com/file/d/1FHbSfDieoTc5rBZLhGisnQscoII6ml_K/view?usp=sharing)
+![Схема](https://github.com/spo0okie/ast-ami/blob/master/doc/ast-ami.class.svg)
 * asterisk генерирует ивент
 * объект класса [[amiConnector]] через ами интерфейс библиотеки phpagi получает его
 * [[amiconnector]] передает их в класс [[chansList]] (список каналов) вызывая типовые обработчики
